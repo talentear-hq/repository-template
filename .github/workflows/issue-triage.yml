@@ -1,0 +1,16 @@
+name: Issue Triage
+
+on:
+    issues:
+        types: [opened]
+
+jobs:
+    triage-issue:
+        uses: talentear-hq/workflows/.github/workflows/issue-triage.yml@83956b5d0605704596da282bc28ff00a7d31b20e # v0.1.1
+        with:
+            discussions_url: https://github.com/${{ github.repository }}/discussions
+            issue_author: ${{ github.event.issue.user.login }}
+            issue_number: ${{ github.event.issue.number }}
+            issue_type_name: ${{ github.event.issue.type.name }}
+        secrets:
+            gh_app_private_key: ${{ secrets.GH_APP_PRIVATE_KEY }}
