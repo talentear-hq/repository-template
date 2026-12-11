@@ -1,28 +1,38 @@
 # Repository template
 
-Generic baseline for new repositories and specialized templates (backend, frontend, microservices, and similar).
+This template provides shared repository structure, community templates, and automation for new Talentear repositories and specialized templates.
 
-## Purpose
+## Set up a new repository
 
-This repository provides a common starting point for:
+- Replace this README with a description of the project.
+- Create a `GOALS.md` file in the repository root. See [Project goals](#project-goals) for what to include.
+- Document the project's technical workflow in [DEVELOPMENT.md](DEVELOPMENT.md).
+- Keep the shared instructions in [AGENTS.md](AGENTS.md). Add project or directory instructions as needed.
 
-- Repository structure.
-- Community templates.
-- Baseline automations.
+## Project goals
 
-After creating a new repository from this template, replace this document with project-specific documentation.
+Use `GOALS.md` to document what the project is trying to achieve. Include the following information where it applies.
+
+- Project purpose.
+- Desired outcomes and how to tell when they have been achieved.
+- Scope and non-goals.
+- Technical and operational constraints.
+- Security, reliability, and recovery expectations supported by the source material.
+- Known unknowns and decisions that still require human input.
+
+Keep goals focused on outcomes. Keep implementation procedures, reusable prompts, and progress updates in their own documents. State capabilities, deadlines, guarantees, and requirements only when the source material supports them.
 
 ## Repository metadata
 
-Configure the following metadata in the repository overview:
+Configure the repository overview as follows.
 
-- Description: Provide a brief summary of the repository's purpose.
-- Topics: Add relevant tags to improve discoverability.
-- Include in the home page: Enable only the sections that the repository actively uses.
+- Summarize the repository's purpose in "Description".
+- Add relevant tags under "Topics".
+- Under "Include in the home page", enable the sections the repository uses.
 
 ## Manual repository settings
 
-Some settings are inherited from organization defaults, but the following must still be configured manually in each repository.
+Apply the following settings in each repository.
 
 - General > Features:
     - Disable "Wikis".
@@ -30,7 +40,7 @@ Some settings are inherited from organization defaults, but the following must s
     - Disable "Projects".
 - General > Pull Requests:
     - Disable "Allow merge commits".
-    - Inside "Allow squash merging", set "Default commit message" to "Pull request title".
+    - Under "Allow squash merging", set "Default commit message" to "Pull request title".
     - Disable "Allow rebase merging".
     - Enable "Automatically delete head branches".
 - General > Issues:
@@ -77,37 +87,31 @@ Some settings are inherited from organization defaults, but the following must s
 
 ### Required status checks
 
-Required status checks are mandatory for repositories that have CI.
-
-Configure required status checks after CI checks are stable and consistently available, which is usually not at repository creation time.
+If the repository has CI, make its status checks required once they are stable and consistently available.
 
 Review and update required status checks whenever workflow check names or CI structure change.
 
 ### Why these defaults
 
-- Squash-only merges keep one semantic commit per pull request, which reduces noise and keeps history easy to scan. This simplifies conventional commits because commit messages inside the branch do not matter; only the pull request title must be semantic.
+- Squash merges use the pull request title for a single commit. Use Conventional Commits for the pull request title to keep the history easy to scan.
 - Restricting tag updates and deletions reduces supply-chain and traceability risks for released versions.
 - Wikis are disabled by default because they are rarely used. Enable this feature only if your repository specifically requires it.
 
 ### Notifications
 
-If repository maintainers want notifications for new issues, pull requests, and discussions, they must subscribe to repository activity via Watch > All Activity.
+To receive notifications for new issues, pull requests, and discussions, select "All Activity" in the "Watch" menu.
 
 ### Discussion categories
 
-To use discussion category forms defined in [organization-wide templates](https://github.com/talentear-hq/.github/tree/main/.github/DISCUSSION_TEMPLATE), the target repository must have matching discussion categories.
-
-Create or validate these categories manually in the Discussions settings:
+Create or confirm the following categories in Discussions settings to enable the [organization's discussion forms](https://github.com/talentear-hq/.github/tree/main/.github/DISCUSSION_TEMPLATE).
 
 - General
 - Feature request
 - Question
 - Show and tell
 
-The form file name must match the category slug. If the names or slugs differ, the form will not apply to that category.
+Match each category slug to its form file name.
 
 ## Contributing
 
-This repository includes a `CONTRIBUTING.md` template intended for project repositories.
-
-It builds upon the organizational contribution policy and extends it with technical guidelines specific to each project.
+Follow the [Talentear contribution guide](https://github.com/talentear-hq/.github/blob/main/CONTRIBUTING.md) for the organization workflow.
