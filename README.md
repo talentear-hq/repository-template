@@ -46,12 +46,7 @@ Apply the following settings in each repository.
     - Enable "Automatically delete head branches".
 - General > Issues:
     - Disable "Auto-close issues with merged linked pull requests".
-- Advanced Security > Dependabot:
-    - Enable "Dependency graph" and "Automatic dependency submission".
-    - Enable "Dependabot malware alerts".
-    - Enable "Dependabot security updates".
-    - Enable "Grouped security updates".
-- Rules > Rulesets: Create three rulesets with status "Active" and leave the "Bypass list" empty (unless explicitly noted).
+- Rulesets > Rulesets: Create three rulesets with status "Active" and leave the "Bypass list" empty (unless explicitly noted).
     - "Tags" ruleset:
         - Targeting criteria: "Include all tags".
         - Rules:
@@ -75,6 +70,12 @@ Apply the following settings in each repository.
                 - Require conversation resolution before merging.
                 - Allowed merge methods: "Squash".
             - Block force pushes.
+- Advanced Security > Dependabot:
+    - Enable "Dependency graph" and "Automatic dependency submission".
+    - Enable "Dependabot alerts".
+    - Enable "Malware alerts".
+    - Enable "Dependabot security updates".
+    - Enable "Grouped security updates".
 
 ### For public repositories only
 
