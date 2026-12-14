@@ -8,6 +8,7 @@ This template provides shared repository structure, community templates, and aut
 - Create a `GOALS.md` file in the repository root. See [Project goals](#project-goals) for what to include.
 - Document the project's technical workflow in [DEVELOPMENT.md](DEVELOPMENT.md).
 - Keep the shared instructions in [AGENTS.md](AGENTS.md). Add project or directory instructions as needed.
+- If the repository is in private development, add `This repository uses the private development policy.` at the end of the `Private development policy` section in [AGENTS.md](AGENTS.md).
 
 ## Project goals
 
@@ -75,25 +76,30 @@ Apply the following settings in each repository.
                 - Allowed merge methods: "Squash".
             - Block force pushes.
 
-**For public repositories only:**
+### For public repositories only
 
 - Advanced Security:
     - Enable "Private vulnerability reporting".
 
-**For private repositories only:**
+### For private repositories only
 
 - Secrets and variables > Actions:
     - Organization secrets are not available to private repositories. Configure required secrets at the repository level.
 
 ### Required status checks
 
-If the repository has CI, make its status checks required once they are stable and consistently available.
+Once the repository's CI checks are stable and consistently available, enable "Require status checks to pass" in the "Default branch" ruleset. Add the required checks and select "Require branches to be up to date before merging".
 
 Review and update required status checks whenever workflow check names or CI structure change.
+
+### Automated release commits
+
+If release automation needs to push commits directly to the default branch, keep the pull request requirement enabled and add only the dedicated release GitHub App to the "Default branch" ruleset's bypass list with "Always allow".
 
 ### Why these defaults
 
 - Squash merges use the pull request title for a single commit. Use Conventional Commits for the pull request title to keep the history easy to scan.
+- Requiring PR branches to be up to date ensures the required CI checks cover the changes against the latest default branch before merge. CD can then focus on release and deployment without repeating those checks.
 - Restricting tag updates and deletions reduces supply-chain and traceability risks for released versions.
 - Wikis are disabled by default because they are rarely used. Enable this feature only if your repository specifically requires it.
 
@@ -103,14 +109,12 @@ To receive notifications for new issues, pull requests, and discussions, select 
 
 ### Discussion categories
 
-Create or confirm the following categories in Discussions settings to enable the [organization's discussion forms](https://github.com/talentear-hq/.github/tree/main/.github/DISCUSSION_TEMPLATE).
+Keep the following default GitHub Discussion categories to use the [organization's discussion forms](https://github.com/talentear-hq/.github/tree/main/.github/DISCUSSION_TEMPLATE).
 
 - General
-- Feature request
-- Question
+- Ideas
+- Q&A
 - Show and tell
-
-Match each category slug to its form file name.
 
 ## Contributing
 
