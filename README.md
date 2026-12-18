@@ -85,11 +85,11 @@ Apply the following settings in each repository.
 ### For private repositories only
 
 - Secrets and variables > Actions:
-    - Organization secrets are not available to private repositories. Configure required secrets at the repository level.
+    - Configure required secrets at the repository level if they are unavailable through the organization.
 
 ### Required status checks
 
-Once the repository's CI checks are stable and consistently available, enable "Require status checks to pass" in the "Default branch" ruleset. Add the required checks and select "Require branches to be up to date before merging".
+In the "Default branch" ruleset, enable "Require status checks to pass" and "Require branches to be up to date before merging". Require PR title validation and add each repository's other required checks once they are stable and consistently available.
 
 Review and update required status checks whenever workflow check names or CI structure change.
 
