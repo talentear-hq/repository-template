@@ -5,7 +5,7 @@ This template provides shared repository structure, community templates, and aut
 ## Set up a new repository
 
 - Replace this README with a description of the project.
-- Create a `GOALS.md` file in the repository root. See [Project goals](#project-goals) for what to include.
+- Replace the contents of [GOALS.md](GOALS.md) with the project's goals. See [Project goals](#project-goals) for what to include.
 - Document the project's technical workflow in [DEVELOPMENT.md](DEVELOPMENT.md).
 - Keep the shared instructions in [AGENTS.md](AGENTS.md). Add project or directory instructions as needed.
 - If the repository is in private development, add `This repository uses the private development policy.` at the end of the `Private development policy` section in [AGENTS.md](AGENTS.md).
@@ -64,18 +64,24 @@ Apply the following settings in each repository.
         - Rules:
             - Restrict deletions.
             - Require linear history.
+            - Block force pushes.
             - Require a pull request before merging:
                 - Required approvals: At least 1 approval from a reviewer with write access.
                 - Dismiss stale pull request approvals when new commits are pushed.
                 - Require conversation resolution before merging.
                 - Allowed merge methods: "Squash".
-            - Block force pushes.
+            - Require status checks to pass:
+                - Require branches to be up to date before merging.
+                - Require the `PR Title` and `Repository checks` jobs from the `Check` workflow. Add each repository's other required checks once they are stable and consistently available.
+
 - Advanced Security > Dependabot:
     - Enable "Dependency graph" and "Automatic dependency submission".
     - Enable "Dependabot alerts".
     - Enable "Malware alerts".
     - Enable "Dependabot security updates".
     - Enable "Grouped security updates".
+
+Review and update required status checks whenever workflow check names or CI structure change.
 
 ### For public repositories only
 
@@ -86,12 +92,6 @@ Apply the following settings in each repository.
 
 - Secrets and variables > Actions:
     - Configure required secrets at the repository level if they are unavailable through the organization.
-
-### Required status checks
-
-In the "Default branch" ruleset, enable "Require status checks to pass" and "Require branches to be up to date before merging". Require PR title validation and add each repository's other required checks once they are stable and consistently available.
-
-Review and update required status checks whenever workflow check names or CI structure change.
 
 ### Automated release commits
 

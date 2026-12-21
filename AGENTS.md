@@ -2,7 +2,7 @@
 
 ## Scope and reviews
 
-- Read `GOALS.md` if present before proposing or making changes. Consult `DEVELOPMENT.md` for the repository's workflow and validation steps when relevant.
+- Read `GOALS.md` before proposing or making changes. Consult `DEVELOPMENT.md` for the repository's workflow and validation steps when relevant.
 - Add complexity for an edge case only when its practical impact justifies it. In reviews, report findings only when you can describe a realistic scenario, who or what is affected, and why it matters.
 
 ## Repository materials
