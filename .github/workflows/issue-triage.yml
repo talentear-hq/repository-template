@@ -9,7 +9,7 @@ permissions:
 
 jobs:
     triage-issue:
-        uses: talentear-hq/workflows/.github/workflows/issue-triage.yml@c7ec0b4766f7e24d5963429b12a097331f75edf1 # v0.3.0
+        uses: talentear-hq/workflows/.github/workflows/issue-triage.yml@5875d988f7a02078e36f28074d6973e9a2eff0a3 # v1.0.0
         with:
             discussions_url: https://github.com/${{ github.repository }}/discussions
             issue_author: ${{ github.event.issue.user.login }}
