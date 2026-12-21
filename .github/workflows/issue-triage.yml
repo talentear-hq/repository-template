@@ -4,11 +4,16 @@ on:
     issues:
         types: [opened]
 
-permissions:
-    issues: write
+permissions: {}
+
+concurrency:
+    group: issue-triage-${{ github.event.issue.number }}
+    cancel-in-progress: true
 
 jobs:
     triage-issue:
+        permissions:
+            issues: write
         uses: talentear-hq/workflows/.github/workflows/issue-triage.yml@5875d988f7a02078e36f28074d6973e9a2eff0a3 # v1.0.0
         with:
             discussions_url: https://github.com/${{ github.repository }}/discussions
