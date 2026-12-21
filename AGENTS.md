@@ -9,8 +9,7 @@
 
 - Write repository materials in English. Keep each Markdown paragraph on a single physical line and preserve structural line breaks.
 - Write documentation and comments in plain language. Keep explanations as short as clarity allows. Use comments for intent or constraints that are hard to infer from the code.
-- Keep `README.md` brief. Update it only when the project overview, its main capabilities, or getting-started steps change.
-- Keep `DEVELOPMENT.md` focused on how to work on the repository. Follow its template structure and update it only when the development workflow changes. Put detailed feature guidance in the relevant reference material when needed.
+- Update each document only when its purpose calls for it, and preserve its scope, structure, and level of detail. Integrate changes into the existing description instead of adding a history of changes or disproportionate detail about new functionality. Put detailed guidance in the appropriate reference material when needed.
 
 ## Private development policy
 
