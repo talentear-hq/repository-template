@@ -7,9 +7,11 @@
 
 ## Repository materials
 
-- Write repository materials in English. Keep each Markdown paragraph on a single physical line and preserve structural line breaks.
+- Use English by default across the repository and in development workflows. Use other languages when the task or content calls for them.
 - Write documentation and comments in plain language. Keep explanations as short as clarity allows. Use comments for intent or constraints that are hard to infer from the code.
-- Update each document only when its purpose calls for it, and preserve its scope, structure, and level of detail. Integrate changes into the existing description instead of adding a history of changes or disproportionate detail about new functionality. Put detailed guidance in the appropriate reference material when needed.
+- Preserve each document's purpose, scope, structure, and level of detail. Update existing documentation when a change makes it inaccurate, misleading, or insufficient for the task it teaches.
+- A change in functionality or contract does not by itself justify adding documentation. Before adding content, identify what readers would be unable to understand or accomplish without it. Avoid additional examples of concepts already explained.
+- Keep feature-specific details in the appropriate reference material. Document contract changes, migration steps, or development history only when explicitly requested or required by the document's purpose.
 
 ## Private development policy
 
